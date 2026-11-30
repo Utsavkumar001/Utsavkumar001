@@ -42,8 +42,6 @@ An NLP-based spam classification project with data preprocessing, model comparis
 ## Connect
 
 - **GitHub:** [@Utsavkumar001](https://github.com/Utsavkumar001)
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Portfolio:** [Add your portfolio URL]
 
 ---
 
